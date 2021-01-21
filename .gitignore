@@ -1,6 +1,4 @@
-.env
 .DS_Store
-.vscode
 
 # Dotnet files
 **/Debug/**
@@ -31,3 +29,4 @@ target/
 .classpath
 .factorypath
 .project
+config.bat
