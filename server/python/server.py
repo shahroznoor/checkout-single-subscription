@@ -6,6 +6,9 @@ Stripe Sample.
 Python 3.6 or newer required.
 """
 
+import utils.http_session
+import utils.transport
+import utils.session
 import stripe
 import json
 import os
