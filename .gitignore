@@ -1,6 +1,4 @@
-.env
 .DS_Store
-.vscode/*
 !.vscode/extensions.json
 
 # Dotnet files
@@ -32,3 +30,4 @@ target/
 .classpath
 .factorypath
 .project
+config.bat
