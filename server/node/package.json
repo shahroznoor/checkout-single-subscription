@@ -4,7 +4,7 @@
   "description": "A Stripe demo",
   "main": "index.js",
   "scripts": {
-    "start": "node server.js",
+    "start": "node init && node server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "stripe-demos",
@@ -13,6 +13,6 @@
     "body-parser": "^1.20.1",
     "dotenv": "^16.0.3",
     "express": "^4.18.2",
-    "stripe": "^10.14.0"
+    "stripe": "^10.15.0"
   }
 }
